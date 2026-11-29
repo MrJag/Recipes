@@ -1,0 +1,46 @@
+{
+  "id": "mila-furman-chicken-kotletki",
+  "schemaVersion": "0.1",
+  "title": "Ground Chicken Cutlets (Kotletki)",
+  "category": "Russian",
+  "status": "draft",
+  "subtitle": "Куриные котлеты · Mila Furman’s original recipe",
+  "yield": "Not specified in source",
+  "headnote": "Tender ground chicken or turkey patties flavored with fresh dill and grated onion, with milk-soaked bread and Greek yogurt or sour cream for moisture. Pan-fry until golden, or finish in the oven at 375°F.",
+  "ingredientGroups": [
+    {
+      "title": null,
+      "items": [
+        "2 slices bread, cut into small cubes",
+        "½ cup milk",
+        "680 g ground chicken, ground turkey, or a mixture (1½ lb)",
+        "½ cup Greek yogurt or sour cream",
+        "1 egg",
+        "1 onion, finely shredded or grated",
+        "2 Tbsp fresh dill, roughly chopped",
+        "Salt and pepper, to taste",
+        "Olive oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "Cube the bread and soak it in the milk for a few minutes.",
+    "In a large bowl, combine the ground poultry, egg, grated onion, chopped dill, yogurt or sour cream, salt and pepper.",
+    "Squeeze excess milk from the bread and add it to the meat mixture. Mix gently by hand just until combined. Fry a small sample until fully cooked and taste to adjust seasoning.",
+    "Heat olive oil in a large skillet over high heat for about 2–3 minutes, watching to prevent smoking. Set up a bowl of water, the meat mixture and a paper-towel-lined platter.",
+    "Wet your hands and form the mixture into flattened, palm-sized oval patties. Carefully slide them into the hot oil.",
+    "Fry for 4–5 minutes on the first side. Flip carefully, reduce heat to medium and continue cooking. Alternatively, transfer the patties to a baking sheet after the first side and finish in a 375°F oven for about 10 minutes instead of frying the second side.",
+    "Check the thickest part of each patty with a thermometer; cook to at least 165°F internal temperature for food safety. Drain briefly on paper towels and serve hot."
+  ],
+  "ingredientNotes": [
+    "The original specifies 1½ lb ground poultry (approximately 680 g); other quantities retain the source’s household measures rather than introducing unverified weights.",
+    "The source lists 1 egg but refers to eggs in the instructions. Use one egg as listed. The printed recipe omits the onion from the mixing step; the author’s accompanying article explicitly includes it, so it is included here.",
+    "Both pan-frying and oven-finishing methods are preserved."
+  ],
+  "reviewFlags": [
+    "Draft: imported from the photographed recipe; yield and complete cooking time are not specified, and family testing has not been confirmed.",
+    "Source specifies 160°F internal temperature; the cookbook directions instead use the USDA safe minimum of 165°F for ground poultry. See https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures.",
+    "Recipe photograph pending."
+  ],
+  "sourceNote": "Mila Furman, Girl and the Kitchen, Ground Chicken Cutlets Куриные Котлеты. Imported from the supplied two-page printout and cross-checked against the author’s matching online recipe: https://girlandthekitchen.com/ukrainian-chicken-kotletky-recipe/ . Original recipe, not a modification of Marianna’s Chicken Kotleti."
+}
