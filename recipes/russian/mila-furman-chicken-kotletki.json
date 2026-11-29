@@ -40,7 +40,8 @@
   "reviewFlags": [
     "Draft: imported from the photographed recipe; yield and complete cooking time are not specified, and family testing has not been confirmed.",
     "Source specifies 160°F internal temperature; the cookbook directions instead use the USDA safe minimum of 165°F for ground poultry. See https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures.",
-    "Recipe photograph pending."
+    "Generated illustrative photograph; not a photo of a family-tested result."
   ],
-  "sourceNote": "Mila Furman, Girl and the Kitchen, Ground Chicken Cutlets Куриные Котлеты. Imported from the supplied two-page printout and cross-checked against the author’s matching online recipe: https://girlandthekitchen.com/ukrainian-chicken-kotletky-recipe/ . Original recipe, not a modification of Marianna’s Chicken Kotleti."
+  "sourceNote": "Mila Furman, Girl and the Kitchen, Ground Chicken Cutlets Куриные Котлеты. Imported from the supplied two-page printout and cross-checked against the author’s matching online recipe: https://girlandthekitchen.com/ukrainian-chicken-kotletky-recipe/ . Original recipe, not a modification of Marianna’s Chicken Kotleti.",
+  "photo": "./public/images/mila-furman-chicken-kotletki.jpg"
 }
