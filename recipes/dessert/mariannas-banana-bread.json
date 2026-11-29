@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.1",
+  "id": "mariannas-banana-bread",
+  "title": "Marianna’s Banana Bread",
+  "category": "Dessert",
+  "status": "draft",
+  "photo": "./public/images/mariannas-banana-bread.jpg",
+  "subtitle": "Moist Banana Bread · Toasted Walnuts & Raisins",
+  "yield": "One loaf (10 servings)",
+  "headnote": "Marianna’s version of Natasha’s Kitchen moist banana bread. Marianna makes her own tweaks, but the details have not yet been recorded. This draft preserves the original printed recipe as the baseline.\n\nPreparation: 10 minutes. Baking: 55–60 minutes. Rest in pan: 10 minutes.",
+  "ingredientGroups": [
+    {
+      "title": null,
+      "items": [
+        "3 very ripe medium/large bananas",
+        "113 g unsalted butter, softened (½ cup / 8 Tbsp)",
+        "150 g granulated sugar (¾ cup)",
+        "2 large eggs, lightly beaten",
+        "180 g all-purpose flour (1½ cups)",
+        "1 tsp baking soda",
+        "½ tsp salt",
+        "½ tsp vanilla extract",
+        "115 g walnuts (1 cup)",
+        "75 g raisins (½ cup)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F. Grease and flour a 9.25 × 5.25 × 2.75-inch loaf pan. Toast the walnuts lightly in a skillet, stirring constantly to prevent burning. Chop coarsely and let cool to room temperature.",
+    "Cream the softened butter and granulated sugar together in a mixing bowl.",
+    "Mash the bananas with a fork until they resemble chunky applesauce. Add to the creamed mixture with the beaten eggs and mix until combined.",
+    "In a separate bowl, whisk together the flour, baking soda and salt. Add to the wet mixture and combine.",
+    "Mix in the vanilla, toasted walnuts and raisins. Pour the batter into the prepared loaf pan. Bake at 350°F for 55–60 minutes, until a toothpick inserted in the center comes out clean.",
+    "Let the loaf rest in the pan for 10 minutes, then transfer to a wire rack to cool."
+  ],
+  "ingredientNotes": [
+    "Gram amounts are approximate conversions from the printed recipe; original volume measurements are retained for reference.",
+    "The printed instructions mention honey as a possible sugar substitute, but do not specify the honey quantity."
+  ],
+  "reviewFlags": [
+    "Draft: Marianna’s personal ingredient and/or method tweaks are not yet specified. Confirm them with Marianna before treating this as her finalized version."
+  ],
+  "sourceNote": "Marianna’s family recipe, based on the user-provided photograph of Natasha’s Kitchen, Moist Banana Bread Recipe (© 2025). The original photograph is preserved in the Google Drive Recipes folder and included as the recipe image. Marianna’s adjustments remain unspecified."
+}

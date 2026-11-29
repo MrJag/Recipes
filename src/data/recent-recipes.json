@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "mariannas-banana-bread",
+      "title": "Marianna’s Banana Bread",
+      "description": "Moist banana bread with toasted walnuts and raisins · Marianna’s tweaks pending",
+      "photo": "./public/images/mariannas-banana-bread.jpg",
+      "draft": true
+    },
+    {
       "slug": "mila-furman-chicken-kotletki",
       "title": "Ground Chicken Cutlets (Kotletki)",
       "description": "Куриные котлеты · Mila Furman’s original recipe",
@@ -12,13 +19,6 @@
       "title": "Rosemary Dry-Brined Smoked Turkey",
       "description": "Brown Sugar Dry Brine · Black Pepper & Sweet Paprika Butter",
       "photo": null,
-      "draft": true
-    },
-    {
-      "slug": "five-cheese-baked-mac-and-cheese",
-      "title": "Five-Cheese Baked Mac and Cheese",
-      "description": "Creamy cavatappi with a crispy Parmesan-panko topping",
-      "photo": "./public/images/five-cheese-baked-mac-and-cheese.jpg",
       "draft": true
     }
   ]
