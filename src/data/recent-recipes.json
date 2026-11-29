@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "mila-furman-chicken-kotletki",
+      "title": "Ground Chicken Cutlets (Kotletki)",
+      "description": "Куриные котлеты · Mila Furman’s original recipe",
+      "photo": null,
+      "draft": true
+    },
+    {
       "slug": "rosemary-smoked-turkey",
       "title": "Rosemary Dry-Brined Smoked Turkey",
       "description": "Brown Sugar Dry Brine · Black Pepper & Sweet Paprika Butter",
@@ -12,13 +19,6 @@
       "title": "Five-Cheese Baked Mac and Cheese",
       "description": "Creamy cavatappi with a crispy Parmesan-panko topping",
       "photo": "./public/images/five-cheese-baked-mac-and-cheese.jpg",
-      "draft": true
-    },
-    {
-      "slug": "japanese-milk-bread",
-      "title": "Japanese Milk Bread (Hokkaido Milk Bread)",
-      "description": "Soft, lightly sweet Japanese bread made with a cooked flour paste (tangzhong).",
-      "photo": null,
       "draft": true
     }
   ]
