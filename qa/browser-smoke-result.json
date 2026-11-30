@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29T17:18:12.712Z",
+  "date": "2026-11-30T00:48:10.064Z",
   "checks": [
     {
       "label": "Cuatro Leches has three linked versions",
@@ -179,7 +179,7 @@
     },
     {
       "label": "Three recent additions appear in directory photo rail",
-      "pass": false
+      "pass": true
     },
     {
       "label": "Recipe header has category dropdown",
@@ -713,7 +713,6 @@
     "Directory filtering loads",
     "Main Dishes bookmark filters correctly",
     "Search clears category selection",
-    "Three recent additions appear in directory photo rail",
     "Recipe header has category dropdown",
     "Saving a recipe preserves blank lines between description paragraphs",
     "Recipe viewer displays saved direction headings",
