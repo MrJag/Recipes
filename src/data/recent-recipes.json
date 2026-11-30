@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "goldees-secret-peach-glaze",
+      "title": "Goldee’s Secret Peach Glaze",
+      "description": "Peach Preserves · White Wine Vinegar · Citrus",
+      "photo": "./public/images/goldees-secret-peach-glaze.jpg",
+      "draft": true
+    },
+    {
       "slug": "mariannas-banana-bread",
       "title": "Marianna’s Banana Bread",
       "description": "Moist Banana Bread · Toasted Walnuts & Raisins",
@@ -12,13 +19,6 @@
       "title": "Ground Chicken Cutlets (Kotletki)",
       "description": "Куриные котлеты · Mila Furman’s original recipe",
       "photo": "./public/images/mila-furman-chicken-kotletki.jpg",
-      "draft": true
-    },
-    {
-      "slug": "rosemary-smoked-turkey",
-      "title": "Rosemary Dry-Brined Smoked Turkey",
-      "description": "Brown Sugar Dry Brine · Black Pepper & Sweet Paprika Butter",
-      "photo": null,
       "draft": true
     }
   ]
