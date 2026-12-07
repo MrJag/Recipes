@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1",
+  "id": "mariannas-cranberry-orange-loaf",
+  "title": "Marianna's Cranberry Orange Loaf",
+  "category": "Dessert",
+  "subtitle": "Cranberry Orange Yogurt Loaf",
+  "yield": "2 loaves (9 × 5-inch pans)",
+  "headnote": "Yield: 2 loaves (9 × 5-inch pans). Prep time: 15 minutes. Bake time: 50–60 minutes. Oven temperature: 350°F.\n\nUpdated to sift the dry ingredients and use the full 300 g of cranberries.",
+  "ingredientGroups": [
+    {
+      "title": "Loaf",
+      "items": [
+        "500 g all-purpose flour",
+        "340 g granulated sugar",
+        "16 g baking powder",
+        "5 g baking soda",
+        "6 g fine salt",
+        "226 g unsalted butter, melted",
+        "4 large eggs",
+        "240 g plain Greek yogurt",
+        "160 g fresh orange juice",
+        "Zest of 4 oranges",
+        "2 tsp vanilla extract",
+        "300 g fresh or frozen cranberries"
+      ]
+    },
+    {
+      "title": "Optional Orange Glaze",
+      "items": [
+        "180 g powdered sugar",
+        "30–40 g fresh orange juice",
+        "1 tsp orange zest"
+      ]
+    }
+  ],
+  "steps": [
+    "Prepare the pans. Preheat the oven to 350°F. Lightly grease two 9 × 5-inch loaf pans and line them with parchment paper, leaving enough overhang to lift out the loaves.",
+    "Prepare the orange sugar. In a large mixing bowl, combine the granulated sugar and orange zest. Rub together with your fingertips for 30–60 seconds until fragrant.",
+    "Combine the wet ingredients. Whisk the melted butter, eggs, Greek yogurt, orange juice and vanilla into the orange sugar.",
+    "Sift the dry ingredients. In a separate bowl, sift together the flour, baking powder, baking soda and salt.",
+    "Make the batter. Gently fold the dry ingredients into the wet ingredients until just combined. Avoid overmixing.",
+    "Add the cranberries. Gently fold in all 300 g of cranberries. If using frozen cranberries, do not thaw them.",
+    "Fill the pans. Divide the batter evenly between the two prepared loaf pans.",
+    "Bake. Bake for 50–60 minutes, or until a toothpick inserted into the center comes out without wet batter.",
+    "Cool. Allow the loaves to cool in their pans for 15 minutes before transferring them to a wire rack to cool completely.",
+    "Optional orange glaze. Whisk together the glaze ingredients until smooth and drizzle over the completely cooled loaves.",
+    "Storage. Room temperature: up to 3 days in an airtight container. Refrigerated: up to 1 week. Frozen: up to 3 months, tightly wrapped. The loaves should develop an even better orange flavor overnight."
+  ],
+  "sourceNote": "Marianna’s family recipe, supplied by the user."
+}
