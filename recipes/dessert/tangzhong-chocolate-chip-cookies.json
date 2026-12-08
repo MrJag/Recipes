@@ -3,7 +3,7 @@
   "id": "tangzhong-chocolate-chip-cookies",
   "title": "Tangzhong Chocolate Chip Cookies",
   "category": "Dessert",
-  "headnote": "Tested October 25, 2026: 50 g cookies baked at 350°F for 14 minutes gave slightly crisp edges and chewy centers. Original cornstarch formula, not the experimental sweet-potato/tapioca-starch substitution.",
+  "headnote": "Tested October 25, 2026: 50 g cookies baked at 350°F for 14 minutes gave slightly crisp edges and chewy centers.",
   "ingredientGroups": [
     {
       "title": "Tangzhong",
@@ -43,5 +43,6 @@
     "Recipe is user-tested, but exact final cooling interval varied in prior instructions (5 versus 10 minutes).",
     "Photo has not been supplied."
   ],
-  "photo": "./public/images/tangzhong-chocolate-chip-cookies.jpg"
+  "photo": "./public/images/tangzhong-chocolate-chip-cookies.jpg",
+  "subtitle": ""
 }
