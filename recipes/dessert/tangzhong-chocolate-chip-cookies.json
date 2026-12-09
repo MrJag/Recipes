@@ -44,5 +44,11 @@
     "Photo has not been supplied."
   ],
   "photo": "./public/images/tangzhong-chocolate-chip-cookies.jpg",
-  "subtitle": ""
+  "subtitle": "",
+  "ingredientNotes": [
+    "Baking experiment — December 8, 2026: 350°F conventional for 15 minutes produced a softer, more tender cookie with lighter color and wider spread. 350°F convection for 14 minutes produced preferred height and deeper golden-brown color, but less tenderness.",
+    "Goal: retain the convection cookie’s height and color while achieving the conventional cookie’s soft, tender texture. Optimize baking conditions before changing ingredient ratios.",
+    "Next experiment: compare 350°F convection for 12 and 13 minutes. If additional browning is needed, consider 375°F convection for 10 minutes; alternatively test 325°F convection for 14 minutes for gentler baking. Check doneness before removing.",
+    "Keep 50 g portions, recipe, starting dough temperature, baking sheet and rack position consistent. Rest on the sheet for 10 minutes; compare height, spread, color and tenderness after 30 minutes and again after 24 hours."
+  ]
 }
