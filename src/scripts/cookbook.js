@@ -469,8 +469,11 @@ function installRecipeScaler() {
   button.title="Scale recipe";
   button.setAttribute("aria-label","Scale recipe");
   button.setAttribute("aria-haspopup","dialog");
-  button.textContent="×";
-  button.style.fontSize="25px";
+  button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M12 6.7V21m-4 0h8M3 3l7.4 2.1m3.2.9L21 8.1"/>
+    <circle cx="12" cy="5.7" r="1.6"/>
+    <path d="M5 3.6 1.5 11h7L5 3.6m-3.5 7.4a3.5 3 0 0 0 7 0M19 7.6 15.5 15h7L19 7.6m-3.5 7.4a3.5 3 0 0 0 7 0"/>
+  </svg>`;
   rail.appendChild(button);
   const dialog=el("dialog","recipe-save-dialog");
   dialog.setAttribute("aria-label","Scale recipe");
