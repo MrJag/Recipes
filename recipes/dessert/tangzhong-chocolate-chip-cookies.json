@@ -41,7 +41,7 @@
   ],
   "reviewFlags": [
     "Recipe is user-tested, but exact final cooling interval varied in prior instructions (5 versus 10 minutes).",
-    "Photo has not been supplied."
+    "The 5 lb variant is scaled and has not been independently baked."
   ],
   "photo": "./public/images/tangzhong-chocolate-chip-cookies.jpg",
   "subtitle": "",
@@ -50,5 +50,65 @@
     "Goal: retain the convection cookie’s height and color while achieving the conventional cookie’s soft, tender texture. Optimize baking conditions before changing ingredient ratios.",
     "Next experiment: compare 350°F convection for 12 and 13 minutes. If additional browning is needed, consider 375°F convection for 10 minutes; alternatively test 325°F convection for 14 minutes for gentler baking. Check doneness before removing.",
     "Keep 50 g portions, recipe, starting dough temperature, baking sheet and rack position consistent. Rest on the sheet for 10 minutes; compare height, spread, color and tenderness after 30 minutes and again after 24 hours."
+  ],
+  "variants": [
+    {
+      "name": "Original batch",
+      "yield": "Approximately 20 cookies at 50 g",
+      "ingredientGroups": [
+        {
+          "title": "Tangzhong",
+          "items": [
+            "18 g all-purpose flour",
+            "60 g whole milk"
+          ]
+        },
+        {
+          "title": "Cookie dough",
+          "items": [
+            "242 g all-purpose flour",
+            "8 g cornstarch",
+            "4 g baking soda",
+            "4 g fine salt",
+            "170 g butter, melted and cooled slightly",
+            "160 g brown sugar",
+            "70 g granulated sugar",
+            "50 g egg (without shell)",
+            "18 g egg yolk",
+            "10 g vanilla extract",
+            "220 g semisweet chocolate chips or chopped chocolate"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5 lb batch (scaled, not independently tested)",
+      "yield": "Approximately 45 cookies at 50 g; about 2,270 g dough",
+      "ingredientGroups": [
+        {
+          "title": "Tangzhong",
+          "items": [
+            "39 g all-purpose flour",
+            "132 g whole milk"
+          ]
+        },
+        {
+          "title": "Cookie dough",
+          "items": [
+            "531 g all-purpose flour",
+            "18 g cornstarch",
+            "9 g baking soda",
+            "9 g fine salt",
+            "373 g unsalted butter, melted and slightly cooled",
+            "351 g light brown sugar",
+            "154 g granulated sugar",
+            "110 g beaten whole eggs (without shells)",
+            "39 g egg yolks",
+            "22 g vanilla bean paste",
+            "483 g semisweet chocolate chips"
+          ]
+        }
+      ]
+    }
   ]
 }
