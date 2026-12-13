@@ -45,12 +45,18 @@
   ],
   "steps": [
     "Pre-heat oven on broil.",
+    {
+      "heading": "Prep charred veggies"
+    },
     "Add peppers, onion, and garlic to a sheet pan then drizzle with some oil and place it under the broiler. Roast for a few minutes, flipping ingredients as needed:",
     "Reserve the garlic for the Instant Pot when it is golden brown on both sides. The garlic will be the first to brown so be careful not to burn it.",
     "Reserve the onion for the Instant Pot when it is nicely charred.",
     "When the peppers are charred on both sides, transfer to a container and cover to let the residual heat steam the skin.",
     "Start Shredded Chicken while waiting for the peppers to steam.",
     "After the peppers have sat covered for at least 3 minutes, remove the stems, skin, and deseed all the peppers. (pro-tip: slice each pepper in half lengthwise and use a measuring spoon or small spoon to quickly scrape the seeds and veins out. optionally leave the jalapeno and serrano seeds in if you like it spicy.)",
+    {
+      "heading": "Shredded chicken"
+    },
     "Add chicken breasts, charred onion, charred garlic, bay leaves, pepper, coriander, salt, chicken bouillon, and water to the Instant Pot. Pressure cook on high for 15 minutes, then quick release.",
     "Start Corn Tortillas while you wait for the chicken to cook.",
     "Transfer the cooked chicken to a cutting board to cool slightly, leaving everything else in the Instant Pot for now.",
@@ -73,5 +79,6 @@
   ],
   "reviewFlags": [],
   "subtitle": "Creamy Green Sauce",
-  "sourceNote": "Inspired by https://www.youtube.com/watch?v=nSD8BBTupgA and https://www.youtube.com/watch?v=Nl4gg4IvrBY."
+  "sourceNote": "Inspired by https://www.youtube.com/watch?v=nSD8BBTupgA and https://www.youtube.com/watch?v=Nl4gg4IvrBY.",
+  "headnote": ""
 }
