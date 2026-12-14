@@ -44,6 +44,9 @@
     }
   ],
   "steps": [
+    {
+      "heading": "Main"
+    },
     "Pre-heat oven on broil.",
     {
       "heading": "Prep charred veggies"
