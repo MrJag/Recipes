@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "goldees-peach-glaze",
+      "title": "Goldee’s Secret Peach Glaze",
+      "description": "Texas BBQ · Sweet, Tangy Peach Glaze",
+      "photo": null,
+      "draft": true
+    },
+    {
       "slug": "mariannas-cranberry-orange-loaf",
       "title": "Marianna's Cranberry Orange Loaf",
       "description": "Cranberry Orange Yogurt Loaf",
@@ -12,13 +19,6 @@
       "title": "Goldee’s Secret Peach Glaze",
       "description": "Peach Preserves · White Wine Vinegar · Citrus",
       "photo": "./public/images/goldees-secret-peach-glaze.jpg",
-      "draft": true
-    },
-    {
-      "slug": "mariannas-banana-bread",
-      "title": "Marianna’s Banana Bread",
-      "description": "Moist Banana Bread · Toasted Walnuts & Raisins",
-      "photo": "./public/images/mariannas-banana-bread.jpg",
       "draft": true
     }
   ]
