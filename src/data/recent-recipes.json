@@ -1,10 +1,10 @@
 {
   "recipes": [
     {
-      "slug": "goldees-peach-glaze",
+      "slug": "goldees-secret-peach-glaze",
       "title": "Goldee’s Secret Peach Glaze",
-      "description": "Texas BBQ · Sweet, Tangy Peach Glaze",
-      "photo": null,
+      "description": "Peach Preserves · White Wine Vinegar · Citrus",
+      "photo": "./public/images/goldees-secret-peach-glaze.jpg",
       "draft": true
     },
     {
@@ -13,13 +13,6 @@
       "description": "Cranberry Orange Yogurt Loaf",
       "photo": null,
       "draft": false
-    },
-    {
-      "slug": "goldees-secret-peach-glaze",
-      "title": "Goldee’s Secret Peach Glaze",
-      "description": "Peach Preserves · White Wine Vinegar · Citrus",
-      "photo": "./public/images/goldees-secret-peach-glaze.jpg",
-      "draft": true
     }
   ]
 }
