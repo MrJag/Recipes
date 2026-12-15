@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1",
+  "id": "goldees-peach-glaze",
+  "title": "Goldee’s Secret Peach Glaze",
+  "category": "American",
+  "status": "draft",
+  "subtitle": "Texas BBQ · Sweet, Tangy Peach Glaze",
+  "description": "A fruity, tangy barbecue dipping sauce for smoked pork belly, ribs and chicken.",
+  "ingredientGroups": [
+    {
+      "title": null,
+      "items": [
+        "320 g peach preserves",
+        "300 g white wine vinegar",
+        "300 g white sugar",
+        "125 g orange juice",
+        "60 g lemon juice",
+        "4.5 g garlic powder",
+        "3.5 g onion powder",
+        "1.2 g white pepper",
+        "1 g mustard powder",
+        "1 g dried oregano",
+        "1 g dried thyme",
+        "1 g ground ginger",
+        "0.7 g turmeric",
+        "0.5 g cayenne pepper",
+        "21 g salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Blend all ingredients until smooth.",
+    "Transfer to a saucepan over medium heat and bring to a gentle simmer, stirring until the sugar and salt dissolve.",
+    "Remove from heat, cool and refrigerate in a covered container.",
+    "Serve alongside smoked pork belly, or brush onto ribs or burnt ends during the final 10–15 minutes of cooking."
+  ],
+  "sourceNote": "Adapted from https://www.houseofplates.com/person/lane-jonny-jalen and https://www.dmagazine.com/recipes/goldees-secret-peach-glaze/. Gram conversions are approximate; Forbes publishes a variant with rice vinegar and 2 heaping teaspoons kosher salt.",
+  "reviewFlags": [
+    "Not yet tested; gram conversions are approximate."
+  ]
+}
