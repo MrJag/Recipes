@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "mariannas-cranberry-orange-loaf",
+      "title": "Marianna's Cranberry Orange Loaf",
+      "description": "Cranberry Orange Yogurt Loaf",
+      "photo": null,
+      "draft": false
+    },
+    {
       "slug": "goldees-secret-peach-glaze",
       "title": "Goldee’s Secret Peach Glaze",
       "description": "Peach Preserves · White Wine Vinegar · Citrus",
@@ -8,11 +15,11 @@
       "draft": true
     },
     {
-      "slug": "mariannas-cranberry-orange-loaf",
-      "title": "Marianna's Cranberry Orange Loaf",
-      "description": "Cranberry Orange Yogurt Loaf",
-      "photo": null,
-      "draft": false
+      "slug": "mariannas-banana-bread",
+      "title": "Marianna’s Banana Bread",
+      "description": "Moist Banana Bread · Toasted Walnuts & Raisins",
+      "photo": "./public/images/mariannas-banana-bread.jpg",
+      "draft": true
     }
   ]
 }
