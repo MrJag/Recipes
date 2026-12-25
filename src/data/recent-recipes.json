@@ -1,24 +1,24 @@
 {
   "recipes": [
     {
-      "slug": "mariannas-cranberry-orange-loaf",
-      "title": "Marianna's Cranberry Orange Loaf",
-      "description": "Cranberry Orange Yogurt Loaf",
-      "photo": null,
-      "draft": false
-    },
-    {
-      "slug": "goldees-secret-peach-glaze",
-      "title": "Goldee’s Secret Peach Glaze",
-      "description": "Peach Preserves · White Wine Vinegar · Citrus",
-      "photo": "./public/images/goldees-secret-peach-glaze.jpg",
+      "slug": "cuatro-sombras-ham-provolone-croissant",
+      "title": "Cuatro Sombras–Inspired Ham & Provolone Croissant",
+      "description": "Black Forest Ham · Provolone · Guava Butter",
+      "photo": "./public/images/cuatro-sombras-ham-provolone-croissant.jpg",
       "draft": true
     },
     {
-      "slug": "mariannas-banana-bread",
-      "title": "Marianna’s Banana Bread",
-      "description": "Moist Banana Bread · Toasted Walnuts & Raisins",
-      "photo": "./public/images/mariannas-banana-bread.jpg",
+      "slug": "princesa-risotto-caribeno",
+      "title": "Princesa–Inspired Risotto Caribeño",
+      "description": "Ropa Vieja · Parmesan · Heavy Cream · Tostones",
+      "photo": "./public/images/princesa-risotto-caribeno.jpg",
+      "draft": true
+    },
+    {
+      "slug": "princesa-christmas-coquito",
+      "title": "Princesa–Inspired Christmas Coquito",
+      "description": "Coconut · Don Q Rum · Cinnamon",
+      "photo": "./public/images/princesa-christmas-coquito.jpg",
       "draft": true
     }
   ]

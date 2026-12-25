@@ -160,7 +160,9 @@
           "slugs": [
             "chicken-plov",
             "chicken-paella",
-            "chicken-langoustine-paella"
+            "chicken-langoustine-paella",
+            "princesa-risotto-caribeno",
+            "cocina-al-fondo-arroz-con-conejo"
           ]
         },
         {
@@ -314,7 +316,8 @@
           "label": "Eggs & Savory Breakfast",
           "slugs": [
             "shakshuka",
-            "oven-baked-bacon"
+            "oven-baked-bacon",
+            "cuatro-sombras-ham-provolone-croissant"
           ]
         }
       ]
@@ -403,7 +406,8 @@
             "sevilla-sour",
             "cardamom-currant-moscow-mule",
             "bergamot-silk-sake-cocktail",
-            "sake-yuzu-cucumber-cocktail"
+            "sake-yuzu-cucumber-cocktail",
+            "princesa-christmas-coquito"
           ]
         },
         {

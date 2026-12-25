@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "0.1",
+  "id": "cuatro-sombras-ham-provolone-croissant",
+  "title": "Cuatro Sombras–Inspired Ham & Provolone Croissant",
+  "subtitle": "Black Forest Ham · Provolone · Guava Butter",
+  "category": "Caribbean",
+  "servings": "2 sandwiches",
+  "prepTime": "10 minutes",
+  "cookTime": "5 minutes",
+  "status": "draft",
+  "photo": "./public/images/cuatro-sombras-ham-provolone-croissant.jpg",
+  "headnote": "An Old San Juan café-inspired croissant with smoky ham, mild melted cheese and sweet-tart guava butter. The four menu ingredients are confirmed; the proportions and technique are an untested home recreation.",
+  "ingredientGroups": [
+    {
+      "title": "Guava butter",
+      "items": [
+        "24 g guava paste (pasta de guayaba)",
+        "16 g unsalted butter, softened"
+      ]
+    },
+    {
+      "title": "Sandwiches",
+      "items": [
+        "2 large all-butter croissants",
+        "100 g Black Forest ham, thinly sliced",
+        "50 g mild provolone cheese"
+      ]
+    }
+  ],
+  "steps": [
+    "Cut the guava paste into small pieces and warm briefly in 5-second microwave intervals until pliable. Cool to lukewarm, then mash with the softened butter until smooth and spreadable.",
+    "Split the croissants horizontally. Spread the guava butter thinly over both cut faces, using about 20 g per sandwich.",
+    "Layer the provolone and loosely folded ham inside each croissant.",
+    "Preheat a panini press to about 325°F. Toast with light pressure for 3–5 minutes until the pastry is crisp and the cheese has melted; check early to avoid burning.",
+    "Rest 1 minute, slice diagonally and serve warm."
+  ],
+  "ingredientNotes": [
+    "The starting guava-paste-to-butter ratio is 3:2 by weight. Test 1:1 for a less sweet, creamier spread, or 2:1 for more intense guava flavor. Record the preferred tested ratio.",
+    "Start without mustard, mayonnaise, added sugar or additional seasoning."
+  ],
+  "reviewFlags": [
+    "Untested draft. The café's exact guava butter formula, ingredient quantities and cooking method have not been published or verified."
+  ],
+  "sourceNote": "Inspired by Café Cuatro Sombras in Puerto Rico. Menus at https://www.orderspoon.com/store/cuatrosombras-vsj and https://www.orderspoon.com/store/cuatrosombrasdorado confirm the croissant, Black Forest ham, provolone and guava butter combination; quantities, ratio and method are proposed. Photograph shows the restaurant sandwich, not a finished home test."
+}

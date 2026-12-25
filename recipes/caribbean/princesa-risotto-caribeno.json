@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "0.1",
+  "id": "princesa-risotto-caribeno",
+  "title": "Princesa–Inspired Risotto Caribeño",
+  "subtitle": "Ropa Vieja · Parmesan · Heavy Cream · Tostones",
+  "category": "Caribbean",
+  "status": "draft",
+  "photo": "./public/images/princesa-risotto-caribeno.jpg",
+  "servings": "2 generous portions",
+  "prepTime": "30 minutes (plus time to cook the beef)",
+  "cookTime": "40 minutes with prepared ropa vieja",
+  "headnote": "A creamy Puerto Rican–Italian risotto with ropa vieja, Parmesan and heavy cream, served with fried green plantains. Ropa vieja, Parmesan and heavy cream were confirmed at the restaurant; the 1859 Puerto Rican cookbook provides a historical inspiration, not the restaurant's exact formula.",
+  "ingredientGroups": [
+    {
+      "title": "Ropa vieja del campesino (historical-inspired component)",
+      "items": [
+        "500 g cooked shredded beef",
+        "45 g pork lard",
+        "10 g all-purpose flour",
+        "20 g garlic, chopped",
+        "180 g yellow onion, chopped",
+        "300 g fresh tomatoes, chopped",
+        "120 g sweet peppers, chopped",
+        "120 g beef stock",
+        "120 ml dry white wine",
+        "8 g fresh parsley",
+        "5 g lemon juice",
+        "Salt to taste"
+      ]
+    },
+    {
+      "title": "Risotto",
+      "items": [
+        "180 g Arborio rice",
+        "250 g prepared ropa vieja",
+        "100 g reserved beef braising liquid or sauce from the ropa vieja",
+        "550 g chicken stock",
+        "60 g Puerto Rican sofrito",
+        "50 g yellow onion, finely diced",
+        "15 g garlic, minced",
+        "40 g roasted red bell pepper",
+        "80 ml dry white wine",
+        "120 g heavy cream",
+        "70 g freshly grated Parmesan",
+        "25 g unsalted butter",
+        "10 g annatto oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "Tostones",
+      "items": [
+        "200 g green plantain",
+        "Neutral frying oil, as needed",
+        "Salt to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Prepare ropa vieja: melt the lard and stir in flour. Add garlic, parsley, onions, tomatoes and peppers; sauté until tender and concentrated.",
+    "Add beef stock, white wine and lemon juice. Fold in cooked shredded beef and simmer about 15 minutes, adding broth as needed. Reserve 250 g of the beef and 100 g of its sauce for the risotto. Save the rest for another meal.",
+    "Warm the chicken stock and reserved beef sauce together. Sauté the onion, garlic, sofrito and roasted red bell pepper in annatto oil.",
+    "Add the Arborio rice and toast for 2 minutes. Deglaze with white wine.",
+    "Gradually add the warm stock mixture and stir frequently for 18–22 minutes. Fold in the shredded ropa vieja in the final 5 minutes.",
+    "Add the heavy cream and simmer gently until incorporated. Off heat, vigorously stir in butter and finely grated Parmesan, adjusting the consistency with a little warm stock if needed.",
+    "Peel green plantain, cut into thick rounds, fry at about 325°F until softened, flatten, and fry again at 375°F until crisp. Drain and season with salt.",
+    "Serve the risotto immediately with crispy tostones."
+  ],
+  "ingredientNotes": [
+    "The restaurant confirmed Parmesan and heavy cream; do not add mozzarella or cream cheese to the baseline.",
+    "Ropa vieja adaptation uses precooked beef. The historical recipe is served with ripe plantains; this reconstruction reserves the meat and sauce for the rice and uses green plantain tostones as shown in the restaurant presentation.",
+    "The historical ropa vieja ingredient quantities and modern methods are estimates. Cumin and oregano from the earlier generic beef draft are deliberately omitted."
+  ],
+  "reviewFlags": [
+    "Draft v0.3 with historical-inspired ropa vieja component. Raw rice variety, ingredient ratios, sauce consistency and restaurant adaptation remain unverified.",
+    "The restaurant dish is the reference photograph, not a tested homemade result."
+  ],
+  "sourceNote": "Inspired by Princesa Cocina Cultura, Old San Juan. Restaurant-confirmed components: ropa vieja, Parmesan and heavy cream. Ropa vieja del campesino adapted from El Cocinero Puerto-Riqueño ó Formulario (1859), https://books.google.com/books?id=1gsMrfmrf3AC ; the restaurant's precise adaptation remains unconfirmed."
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1",
+  "id": "cocina-al-fondo-arroz-con-conejo",
+  "title": "Cocina al Fondo–Inspired Arroz con Conejo",
+  "subtitle": "Warm-Spiced Rabbit Rice · Plátano Maduro al Pilón",
+  "category": "Caribbean",
+  "status": "draft",
+  "photo": "./public/images/cocina-al-fondo-arroz-con-conejo.jpg",
+  "servings": "4–6 portions (estimated)",
+  "prepTime": "35 minutes (estimated)",
+  "cookTime": "2–3 hours (estimated)",
+  "headnote": "Working reconstruction of the stewed, shredded rabbit rice at Cocina al Fondo in San Juan. Target: slightly sticky, glossy, cohesive rice with distinguishable grains, subtle warm spice, background sweetness and no dairy. The sweet ripe plantain is partly crushed and wrapped in banana leaf. Exact restaurant recipe unverified.",
+  "ingredientGroups": [
+    {
+      "title": "Rabbit and rice",
+      "items": [
+        "1.4–1.6 kg whole bone-in rabbit (3–3½ lb; target 500 g cooked, shredded meat)",
+        "400 g medium-grain rice (Goya grano mediano for initial test)",
+        "Rabbit or low-sodium chicken stock, as needed for braising (start with 600–800 g, proposed)",
+        "Water and salt for cooking rice",
+        "A little oil for cooking rice",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "title": "Aromatic base",
+      "items": [
+        "150 g yellow onion",
+        "100 g Cubanelle pepper",
+        "75 g ají dulce",
+        "30 g garlic",
+        "10 g culantro (recao)",
+        "25 g cilantro",
+        "30 g scallions",
+        "60 g fresh grated tomato",
+        "45 g olive oil"
+      ]
+    },
+    {
+      "title": "Experimental spice blend",
+      "items": [
+        "0.40 g ground cinnamon",
+        "0.75 g ground turmeric",
+        "1.50 g sweet paprika",
+        "1.00 g ground cumin",
+        "0.30 g ground coriander seed",
+        "1.00 g ground black pepper",
+        "1.00 g dried oregano",
+        "1 bay leaf"
+      ]
+    },
+    {
+      "title": "Plátano maduro en hoja",
+      "items": [
+        "2 very ripe black-spotted plantains (approx. 400 g peeled, proposed)",
+        "Banana leaves, softened and cleaned",
+        "Small pinch of salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the rabbit with salt, black pepper, a portion of the garlic and oregano. Brown thoroughly in olive oil; remove.",
+    "Finely chop onion, Cubanelle, ají dulce, remaining garlic and culantro. Cook in the residual fat and remaining olive oil until golden.",
+    "Add turmeric, sweet paprika, cumin, cinnamon and coriander. Cook gently for 8–10 minutes, moistening with stock if needed to prevent scorching.",
+    "Add the grated tomato and reduce. Return the rabbit with stock and bay leaf. Cover and braise gently until cooked through and fork tender.",
+    "Remove and debone completely; shred the meat into strands. Reduce the braising liquid until it lightly coats a spoon, keeping the softened sofrito vegetables. Blend a small portion if a slightly creamier sauce is needed.",
+    "Separately cook the rice in lightly salted water and a little oil; rinse only briefly so some starch remains.",
+    "Sauté the rabbit with scallions in a wide pan, fold in cooked rice and gradually add the concentrated braising liquid. Aim for a glossy texture with distinguishable grains and no pooled liquid. Finish with chopped cilantro; mold the rice immediately.",
+    "Cut ripe plantains into ¾-inch chunks and cook gently until tender and naturally caramelized. Lightly crush roughly 20% as a binder; leave the remaining pieces intact. Season with salt, roll snugly in softened banana leaves into cylinders about 1½ inches across, and steam 10–15 minutes. Serve alongside the rice."
+  ],
+  "ingredientNotes": [
+    "Latest exploratory ratios: 400 g uncooked rice and about 500 g cooked shredded rabbit. Medium grain is the first test; jasmine remains an alternative, and basmati is excluded.",
+    "Test the sauce concentration separately: for 150 g cooked rice and 75 g rabbit, compare 15 g, 30 g and 45 g reduced sauce; 30 g is the current best hypothesis. Use equal finishing time and heat.",
+    "Compare rice varieties and spice blends in controlled trials. Keep allspice, cardamom, nutmeg, smoked paprika, dairy and coconut out of the baseline.",
+    "A later texture experiment could test a small grated green banana addition against an otherwise identical control; not part of the baseline."
+  ],
+  "reviewFlags": [
+    "Untested working draft. User-observed shredded rabbit, slight stickiness, subtle warming spice and sweet plantain in leaf are confirmed observations; exact rice variety, spice ratios, stock volume and separate cooking technique are hypotheses.",
+    "No authentic restaurant recipe was found; supporting chef recipes are related preparations, not direct evidence of ingredients in this dish. Photo depicts the restaurant dish."
+  ],
+  "sourceNote": "Inspired by Cocina al Fondo, San Juan: https://www.cocinaalfondo.com/menu-esp and https://www.cocinaalfondo.com/menu-eng . Technique research: https://chefpineiro.com/arroz-mamposteao-boricua-pollo/ ; related spiced sofrito by Natalia Vallejo: https://superbowlconsaborboricua.com/site/receta_en.php?recipe=tostones_sofrito . Historical review of the rabbit rice: https://elexquisitopr.com/cocina-al-fondo-santurce-puerto-rico/ . Not the restaurant's actual recipe."
+}

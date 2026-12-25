@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1",
+  "id": "princesa-christmas-coquito",
+  "title": "Princesa–Inspired Christmas Coquito",
+  "subtitle": "Coconut · Don Q Rum · Cinnamon",
+  "category": "Drinks",
+  "status": "draft",
+  "servings": "Approximately 1.5 L",
+  "prepTime": "10 minutes + 12–24 hours chilling",
+  "photo": "./public/images/princesa-christmas-coquito.jpg",
+  "headnote": "A creamy, eggless Puerto Rican holiday cocktail inspired by the coquito at Princesa in Old San Juan, with a toasted coconut rim and cinnamon stick. Untested restaurant-inspired reconstruction, not the café's confirmed formula.",
+  "ingredientGroups": [
+    {
+      "title": "Coquito",
+      "items": [
+        "400 g full-fat coconut milk",
+        "354 g evaporated milk",
+        "300 g sweetened condensed milk",
+        "250 g Coco López cream of coconut",
+        "240 ml Don Q Cristal rum",
+        "60 ml Don Q Gold rum",
+        "5 ml vanilla extract",
+        "2 g ground cinnamon",
+        "0.5 g freshly grated nutmeg",
+        "1 g fine sea salt",
+        "2 cinnamon sticks"
+      ]
+    },
+    {
+      "title": "For serving (per glass)",
+      "items": [
+        "8 g toasted shredded coconut",
+        "5 g cream of coconut (rim)",
+        "1 cinnamon stick",
+        "Pinch of ground cinnamon",
+        "Ice, as needed"
+      ]
+    }
+  ],
+  "steps": [
+    "Blend the coconut milk, evaporated milk, condensed milk, cream of coconut, vanilla, spices and salt until smooth.",
+    "Add both rums and blend briefly.",
+    "Transfer to a sealed glass bottle with the cinnamon sticks; refrigerate 12–24 hours.",
+    "Toast the shredded coconut lightly and cool. Coat the rim of a rocks glass with cream of coconut and dip into toasted coconut.",
+    "Shake the chilled coquito, pour about 150 ml over ice, and garnish with a cinnamon stick and a light dusting of cinnamon."
+  ],
+  "ingredientNotes": [
+    "Keep refrigerated and consume within four days. Shake well before serving.",
+    "Yield is approximate and should be measured when tested."
+  ],
+  "reviewFlags": [
+    "Draft: rum blend, proportions, garnishes and exact method are unverified; photo depicts the restaurant drink."
+  ],
+  "sourceNote": "Restaurant-inspired draft based on the coquito served at Princesa Cocina Cultura, Old San Juan, and the traditional eggless, four-milk Puerto Rican coquito method. No exact restaurant recipe confirmed."
+}
