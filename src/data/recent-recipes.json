@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "cocina-al-fondo-arroz-con-conejo",
+      "title": "Cocina al Fondo–Inspired Arroz con Conejo",
+      "description": "Warm-Spiced Rabbit Rice · Plátano Maduro al Pilón",
+      "photo": "./public/images/cocina-al-fondo-arroz-con-conejo.jpg",
+      "draft": true
+    },
+    {
       "slug": "cuatro-sombras-ham-provolone-croissant",
       "title": "Cuatro Sombras–Inspired Ham & Provolone Croissant",
       "description": "Black Forest Ham · Provolone · Guava Butter",
@@ -12,13 +19,6 @@
       "title": "Princesa–Inspired Risotto Caribeño",
       "description": "Ropa Vieja · Parmesan · Heavy Cream · Tostones",
       "photo": "./public/images/princesa-risotto-caribeno.jpg",
-      "draft": true
-    },
-    {
-      "slug": "princesa-christmas-coquito",
-      "title": "Princesa–Inspired Christmas Coquito",
-      "description": "Coconut · Don Q Rum · Cinnamon",
-      "photo": "./public/images/princesa-christmas-coquito.jpg",
       "draft": true
     }
   ]
