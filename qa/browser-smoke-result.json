@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30T00:48:10.064Z",
+  "date": "2026-12-25T04:18:46.686Z",
   "checks": [
     {
       "label": "Cuatro Leches has three linked versions",
@@ -87,7 +87,7 @@
     },
     {
       "label": "Drinks category filtering matches taxonomy",
-      "pass": true
+      "pass": false
     },
     {
       "label": "Directory heading is visible",
@@ -467,7 +467,7 @@
     },
     {
       "label": "Saving a recipe preserves blank lines between description paragraphs",
-      "pass": false
+      "pass": true
     },
     {
       "label": "Ingredient group insertion is saved in recipe JSON",
@@ -503,7 +503,7 @@
     },
     {
       "label": "Recipe viewer displays saved direction headings",
-      "pass": false
+      "pass": true
     },
     {
       "label": "Recipe viewer numbers directions sequentially across headings",
@@ -711,14 +711,13 @@
     "CraftyBaking version loads",
     "Header dropdown lists all taxonomy groups",
     "Directory filtering loads",
+    "Drinks category filtering matches taxonomy",
     "Main Dishes bookmark filters correctly",
     "Search clears category selection",
     "Recipe header has category dropdown",
-    "Saving a recipe preserves blank lines between description paragraphs",
-    "Recipe viewer displays saved direction headings",
     "Confirmed GitHub save caches tab-only access",
     "Cached access has a future expiry",
-    "TEST ERROR: page.evaluate: TypeError: Cannot set properties of null (setting 'expiresAt')\n    at eval (eval at evaluate (:370:30), <anonymous>:4:18)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /home/runner/work/Recipes/Recipes/qa/browser-smoke.mjs:535:13"
+    "TEST ERROR: page.evaluate: TypeError: Cannot set properties of null (setting 'expiresAt')\n    at eval (eval at evaluate (:377:30), <anonymous>:4:18)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)\n    at /home/runner/work/Recipes/Recipes/qa/browser-smoke.mjs:535:13"
   ],
   "pass": false
 }
