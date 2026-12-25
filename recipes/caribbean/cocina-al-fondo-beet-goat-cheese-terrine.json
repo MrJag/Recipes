@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1",
+  "id": "cocina-al-fondo-beet-goat-cheese-terrine",
+  "title": "Cocina al Fondo–Inspired Beet & Goat Cheese Terrine",
+  "subtitle": "Roasted Beets · Chèvre · Honey · Almonds",
+  "category": "Caribbean",
+  "status": "draft",
+  "photo": "./public/images/cocina-al-fondo-beet-goat-cheese-terrine.jpg",
+  "servings": "4–6 appetizer portions (estimated)",
+  "prepTime": "30 minutes plus overnight chilling",
+  "cookTime": "45–70 minutes (estimated)",
+  "headnote": "A colorful chilled terrine inspired by the appetizer at Cocina al Fondo in San Juan. Thin layers of sweet earthy beet and tangy goat cheese, served with honey, almonds, cherry tomatoes, fresh greens and toasted artisanal bread. The menu confirms the core ingredients; the preparation and quantities are an untested home recreation.",
+  "ingredientGroups": [
+    {
+      "title": "Terrine",
+      "items": [
+        "600 g red beets, whole and unpeeled",
+        "250 g fresh soft goat cheese (Lucía if available; mild fresh chèvre otherwise)",
+        "20–30 g heavy cream, only as needed to soften the cheese",
+        "10 g olive oil",
+        "Fine sea salt and black pepper, to taste"
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        "150 g red and yellow cherry tomatoes, halved",
+        "40 g whole almonds, toasted and roughly chopped",
+        "30 g mild honey, plus more to taste",
+        "15 g extra-virgin olive oil",
+        "30 g mixed baby greens or red-veined sorrel leaves",
+        "Edible flowers (optional)",
+        "120–160 g artisanal baguette or sourdough, cut into thick slices and toasted"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F. Wash the beets, toss with 10 g olive oil and a little salt, wrap individually in foil, and roast until easily pierced with a knife (45–70 minutes, depending on size). Cool completely, peel, and slice about ⅛ inch thick.",
+    "Pat the slices dry. Beat the goat cheese until spreadable, adding a little cream only if needed. Season lightly with salt and pepper. For a pink filling matching the photo, let the beet pigment bleed naturally into the cheese as the terrine chills; if needed, test a small spoonful of beet purée in part of the cheese.",
+    "Line a small loaf pan or rectangular terrine mold with plastic wrap, leaving enough overhang to cover. Layer overlapping beet slices and thin, even layers of the goat cheese. Alternate until the mold is filled; finish with a layer of beets. Fold the wrap over, press gently, and refrigerate at least 4 hours, ideally overnight.",
+    "Toast almonds in a dry skillet and chop roughly. Halve cherry tomatoes and toast the bread until crisp.",
+    "Unmold the chilled terrine. Trim edges if desired and slice into neat portions with a warm clean knife, wiping between slices.",
+    "Drizzle the terrine with honey and a little extra-virgin olive oil, then scatter toasted almonds, cherry tomatoes, tender greens and optional edible flowers around it. Serve with warm toasted bread."
+  ],
+  "ingredientNotes": [
+    "Menu-confirmed: beet, Lucía goat cheese, honey, cherry tomatoes, almonds and artisanal toast. The photograph shows tender greens and strongly colored leaves; red-veined sorrel is a presentation suggestion, not a verified ingredient.",
+    "Roasting, cheese-to-beet ratio, optional cream and olive oil are proposed. Chill and press to achieve distinct layers; don't blend the entire terrine.",
+    "Use only known edible flowers if garnishing."
+  ],
+  "reviewFlags": [
+    "Untested copycat. The chef has described beet and goat cheese terrine as a favorite starter, but no exact restaurant formula was located.",
+    "Photo depicts the restaurant dish, not a tested home result."
+  ],
+  "sourceNote": "Cocina al Fondo's official menus: https://www.cocinaalfondo.com/menu-esp and https://www.cocinaalfondo.com/menu-eng . Restaurant menu ingredients verified; quantities, layering technique and seasoning are proposed."
+}

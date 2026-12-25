@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "cocina-al-fondo-beet-goat-cheese-terrine",
+      "title": "Cocina al Fondo–Inspired Beet & Goat Cheese Terrine",
+      "description": "Roasted Beets · Chèvre · Honey · Almonds",
+      "photo": "./public/images/cocina-al-fondo-beet-goat-cheese-terrine.jpg",
+      "draft": true
+    },
+    {
       "slug": "cocina-al-fondo-arroz-con-conejo",
       "title": "Cocina al Fondo–Inspired Arroz con Conejo",
       "description": "Warm-Spiced Rabbit Rice · Plátano Maduro al Pilón",
@@ -12,13 +19,6 @@
       "title": "Cuatro Sombras–Inspired Ham & Provolone Croissant",
       "description": "Black Forest Ham · Provolone · Guava Butter",
       "photo": "./public/images/cuatro-sombras-ham-provolone-croissant.jpg",
-      "draft": true
-    },
-    {
-      "slug": "princesa-risotto-caribeno",
-      "title": "Princesa–Inspired Risotto Caribeño",
-      "description": "Ropa Vieja · Parmesan · Heavy Cream · Tostones",
-      "photo": "./public/images/princesa-risotto-caribeno.jpg",
       "draft": true
     }
   ]
