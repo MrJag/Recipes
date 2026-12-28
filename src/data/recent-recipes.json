@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "baked-brie-fig-pistachio-apricot",
+      "title": "Baked Brie with Fig Jam, Pistachios & Apricots",
+      "description": "A generous topping of fig preserves, salted pistachios and dried apricots, finished with fresh thyme.",
+      "photo": "./public/images/baked-brie-fig-pistachio-apricot.jpg",
+      "draft": false
+    },
+    {
       "slug": "cocina-al-fondo-beet-goat-cheese-terrine",
       "title": "Cocina al Fondo–Inspired Beet & Goat Cheese Terrine",
       "description": "Roasted Beets · Chèvre · Honey · Almonds",
@@ -12,13 +19,6 @@
       "title": "Cocina al Fondo–Inspired Arroz con Conejo",
       "description": "Warm-Spiced Rabbit Rice · Plátano Maduro al Pilón",
       "photo": "./public/images/cocina-al-fondo-arroz-con-conejo.jpg",
-      "draft": true
-    },
-    {
-      "slug": "cuatro-sombras-ham-provolone-croissant",
-      "title": "Cuatro Sombras–Inspired Ham & Provolone Croissant",
-      "description": "Black Forest Ham · Provolone · Guava Butter",
-      "photo": "./public/images/cuatro-sombras-ham-provolone-croissant.jpg",
       "draft": true
     }
   ]

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1",
+  "id": "baked-brie-fig-pistachio-apricot",
+  "title": "Baked Brie with Fig Jam, Pistachios & Apricots",
+  "category": "American",
+  "subtitle": "Fig preserves · Turkish apricots · Fresh thyme",
+  "servings": "6–8",
+  "prepTime": "10 min active",
+  "cookTime": "15–20 min",
+  "photo": "./public/images/baked-brie-fig-pistachio-apricot.jpg",
+  "photoCredit": "AI-generated illustration",
+  "source": "Adapted from https://www.reddit.com/r/Cheese/s/XAtxeW8MYK",
+  "ingredientGroups": [
+    {
+      "title": null,
+      "items": [
+        "454 g (16 oz) whole wheel of double or triple cream Brie",
+        "150 g fig preserves, divided",
+        "80 g lightly salted, dry-roasted pistachios, shelled",
+        "50 g dried Turkish apricots",
+        "½ tsp fresh thyme leaves",
+        "1 small pinch of flaky sea salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Take the Brie out of the refrigerator 20–30 minutes before baking. Preheat a conventional oven to 350°F.",
+    "If the apricots are firm, soak them in warm water for 10 minutes, then drain and pat dry. Dice into ¼-inch pieces. Roughly chop two-thirds of the pistachios and leave the rest whole.",
+    "Unwrap the Brie and set it in a shallow ovenproof serving dish. Leave the rind intact. Spread 50 g of the fig preserves over the top and sides.",
+    "Stir the apricots and all the pistachios into the remaining 100 g of preserves. Mound the mixture over the Brie, letting some tumble over the edges.",
+    "Bake uncovered for 15–20 minutes. Check at 15 minutes. The wheel should yield easily to gentle pressure while still holding its shape.",
+    "Rest for 3 minutes. Scatter the thyme and flaky salt over the top. Serve warm with toasted baguette slices, rosemary crackers, sliced apples or pears."
+  ],
+  "reviewFlags": []
+}
