@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "sueno-pozole-verde",
+      "title": "Sueño–Inspired Pozole Verde de Pollo",
+      "description": "Roasted poblano · Tomatillo · White hominy",
+      "photo": "./public/images/sueno-pozole-verde.jpg",
+      "draft": true
+    },
+    {
       "slug": "baked-brie-fig-pistachio-apricot",
       "title": "Baked Brie with Fig Jam, Pistachios & Apricots",
       "description": "Fig preserves · Turkish apricots · Fresh thyme",
@@ -12,13 +19,6 @@
       "title": "Cocina al Fondo–Inspired Beet & Goat Cheese Terrine",
       "description": "Roasted Beets · Chèvre · Honey · Almonds",
       "photo": "./public/images/cocina-al-fondo-beet-goat-cheese-terrine.jpg",
-      "draft": true
-    },
-    {
-      "slug": "cocina-al-fondo-arroz-con-conejo",
-      "title": "Cocina al Fondo–Inspired Arroz con Conejo",
-      "description": "Warm-Spiced Rabbit Rice · Plátano Maduro al Pilón",
-      "photo": "./public/images/cocina-al-fondo-arroz-con-conejo.jpg",
       "draft": true
     }
   ]

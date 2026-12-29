@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.1",
+  "id": "sueno-pozole-verde",
+  "title": "Sueño–Inspired Pozole Verde de Pollo",
+  "category": "Mexican",
+  "status": "draft",
+  "subtitle": "Roasted poblano · Tomatillo · White hominy",
+  "servings": "6",
+  "prepTime": "20 min",
+  "cookTime": "45 min",
+  "photo": "./public/images/sueno-pozole-verde.jpg",
+  "photoCredit": "Original dining photo at Sueño",
+  "source": "Reconstructed from the menu at https://richardson.suenotx.com/menu and the original dining photo. Proportions and method are estimates.",
+  "ingredientGroups": [
+    {
+      "title": "Chicken & hominy",
+      "items": [
+        "1.8 L (7½ cups) low-sodium chicken stock",
+        "680 g boneless, skinless chicken breasts",
+        "150 g white onion, quartered",
+        "5 garlic cloves, peeled",
+        "6 g fine sea salt, plus more to taste",
+        "600 g drained white hominy, rinsed"
+      ]
+    },
+    {
+      "title": "Verde",
+      "items": [
+        "3 large poblano chiles (about 350 g)",
+        "400 g tomatillos, husked and rinsed",
+        "15 g cilantro leaves and tender stems",
+        "1 tbsp neutral oil",
+        "1 tsp dried Mexican oregano, divided"
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        "150 g green cabbage, thinly sliced",
+        "2 ripe avocados, sliced",
+        "18 paper-thin rounds of red radish",
+        "6 small cilantro sprigs",
+        "Lime wedges, optional"
+      ]
+    }
+  ],
+  "steps": [
+    "Broil the poblanos 4 inches from high heat, turning until blistered all over, 8–12 minutes. Cover in a bowl for 10 minutes. Peel and discard the stems and seeds.",
+    "Meanwhile, bring the stock, onion, garlic and salt to a simmer in a 6-quart pot. Add the chicken and keep the liquid just below a simmer until the thickest part reaches 165°F, about 15–22 minutes. Rest the chicken for 5 minutes, then pull into bite-size strands.",
+    "Lift the onion and garlic into a blender. Add the hominy to the stock and simmer gently while you make the verde.",
+    "Cover the tomatillos with water in a saucepan. Simmer until olive green and just tender, 5–8 minutes. Drain. Blend with the onion, garlic, poblanos, cilantro and 1 cup of stock from the pot until smooth. Vent the lid and cover with a folded towel.",
+    "Heat the oil in a deep skillet over medium heat. Carefully pour in the purée and stir for 5 minutes, until the sharp raw aroma mellows. Stir into the hominy with ½ tsp crumbled oregano. Simmer uncovered for 10 minutes.",
+    "Return the chicken and warm through gently. Taste for salt. The broth should run freely off a spoon. If thick, add hot water ¼ cup at a time.",
+    "Divide the avocado among six bowls. Ladle in the pozole, then scatter cabbage loosely across the surface. Finish each bowl with the remaining oregano, three overlapping radish rounds and a cilantro sprig. Offer lime on the side."
+  ],
+  "reviewFlags": [],
+  "headnote": ""
+}
