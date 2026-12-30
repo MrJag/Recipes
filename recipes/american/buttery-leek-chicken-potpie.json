@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1",
+  "id": "buttery-leek-chicken-potpie",
+  "title": "Buttery Leek Chicken Potpie",
+  "subtitle": "Leeks · Rotisserie chicken · Puff pastry",
+  "category": "American",
+  "status": "draft",
+  "photo": "./public/images/buttery-leek-chicken-potpie.jpg",
+  "photoCredit": "AI-generated illustration (not the NYT photograph)",
+  "headnote": "Saved for later import from NYT Cooking. Source rating: 5 stars; total time: 1 hour 40 minutes (as shared). The description indicates a creamy chicken and leek filling with celery, thyme and puff pastry. Exact ingredient amounts, yield and directions are pending verification; this is not yet a cookable recipe.",
+  "ingredientGroups": [
+    {
+      "title": "Known components (quantities not yet verified)",
+      "items": [
+        "Leeks",
+        "Cooked rotisserie chicken",
+        "Celery",
+        "Thyme",
+        "Puff pastry"
+      ]
+    }
+  ],
+  "steps": [
+    "Refer to the original NYT Cooking recipe for the complete ingredient list, quantities and instructions until the import can be finished."
+  ],
+  "source": "https://cooking.nytimes.com/recipes/797877730-buttery-leek-chicken-pot-pie",
+  "sourceNote": "NYT Cooking, Buttery Leek Chicken Potpie: https://cooking.nytimes.com/recipes/797877730-buttery-leek-chicken-pot-pie. Full recipe currently inaccessible; complete import pending. Image is an original AI-generated illustration, not the source photography.",
+  "reviewFlags": [
+    "Incomplete source import: exact ingredients, amounts, yield, temperature, timing and method require the original recipe. Do not treat the listed components as an exhaustive ingredient list."
+  ]
+}

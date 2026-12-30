@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "buttery-leek-chicken-potpie",
+      "title": "Buttery Leek Chicken Potpie",
+      "description": "Leeks · Rotisserie chicken · Puff pastry",
+      "photo": "./public/images/buttery-leek-chicken-potpie.jpg",
+      "draft": true
+    },
+    {
       "slug": "sueno-pozole-verde",
       "title": "Sueño–Inspired Pozole Verde de Pollo",
       "description": "Roasted poblano · Tomatillo · White hominy",
@@ -13,13 +20,6 @@
       "description": "Fig preserves · Turkish apricots · Fresh thyme",
       "photo": "./public/images/baked-brie-fig-pistachio-apricot.jpg",
       "draft": false
-    },
-    {
-      "slug": "cocina-al-fondo-beet-goat-cheese-terrine",
-      "title": "Cocina al Fondo–Inspired Beet & Goat Cheese Terrine",
-      "description": "Roasted Beets · Chèvre · Honey · Almonds",
-      "photo": "./public/images/cocina-al-fondo-beet-goat-cheese-terrine.jpg",
-      "draft": true
     }
   ]
 }
