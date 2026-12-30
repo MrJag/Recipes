@@ -1,6 +1,13 @@
 {
   "recipes": [
     {
+      "slug": "amish-cinnamon-rolls",
+      "title": "Elizabeth Yoder’s Amish Cinnamon Rolls",
+      "description": "Soft yeast dough · Brown sugar cinnamon · Butter icing",
+      "photo": "./public/images/amish-cinnamon-rolls.jpg",
+      "draft": true
+    },
+    {
       "slug": "buttery-leek-chicken-potpie",
       "title": "Buttery Leek Chicken Potpie",
       "description": "Leeks · Rotisserie chicken · Puff pastry",
@@ -13,13 +20,6 @@
       "description": "Roasted poblano · Tomatillo · White hominy",
       "photo": "./public/images/sueno-pozole-verde.jpg",
       "draft": true
-    },
-    {
-      "slug": "baked-brie-fig-pistachio-apricot",
-      "title": "Baked Brie with Fig Jam, Pistachios & Apricots",
-      "description": "Fig preserves · Turkish apricots · Fresh thyme",
-      "photo": "./public/images/baked-brie-fig-pistachio-apricot.jpg",
-      "draft": false
     }
   ]
 }

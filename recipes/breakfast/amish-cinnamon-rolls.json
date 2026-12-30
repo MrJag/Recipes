@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "0.1",
+  "id": "amish-cinnamon-rolls",
+  "title": "Elizabeth Yoder’s Amish Cinnamon Rolls",
+  "subtitle": "Soft yeast dough · Brown sugar cinnamon · Butter icing",
+  "category": "Breakfast",
+  "status": "draft",
+  "photo": "./public/images/amish-cinnamon-rolls.jpg",
+  "photoCredit": "AI-generated illustration",
+  "headnote": "Traditional Amish-style cinnamon rolls with a soft yeast-raised dough, a brown sugar and cinnamon center, and whipped butter icing. Imported from Elizabeth Yoder’s recipe shared by Mad Scientist BBQ; not yet tested in our kitchen.",
+  "ingredientGroups": [
+    {
+      "title": "Dough",
+      "items": [
+        "1 packet active dry yeast (about 7 g)",
+        "1 cup lukewarm water (about 240 g)",
+        "1 tsp granulated sugar, for the yeast",
+        "1 cup milk (about 245 g)",
+        "6 tbsp granulated sugar (about 75 g)",
+        "6 tbsp shortening (about 72 g)",
+        "1½ tsp salt",
+        "1 egg",
+        "Up to 6 cups all-purpose flour (about 720 g)"
+      ]
+    },
+    {
+      "title": "Filling",
+      "items": [
+        "Melted butter, enough to coat the dough",
+        "Brown sugar, to taste",
+        "Ground cinnamon, to taste"
+      ]
+    },
+    {
+      "title": "Butter icing",
+      "items": [
+        "3 cups powdered sugar (about 360 g)",
+        "1 stick (½ cup / 113 g) butter, softened",
+        "1 tsp vanilla extract",
+        "Milk, as needed for consistency"
+      ]
+    }
+  ],
+  "steps": [
+    "Stir the yeast and 1 tsp sugar into the lukewarm water. Leave for 5–10 minutes to activate.",
+    "Scald the milk, then stir in the 6 tbsp sugar, shortening and salt. Let it cool until lukewarm before combining with the yeast mixture. Beat in the egg.",
+    "Work in the flour a little at a time until the dough is soft and slightly sticky. Knead until smooth, then cover and leave in a warm spot until its volume doubles.",
+    "Roll the dough into a rectangle about ½ inch thick. Spread melted butter across the surface, then scatter brown sugar and cinnamon evenly over it. Roll the rectangle up firmly and slice into 1-inch-thick rolls.",
+    "Place the rolls in a greased baking pan. Let them rise for 30–60 minutes, or until doubled.",
+    "Bake at 400°F for approximately 15 minutes, until lightly golden.",
+    "Beat the powdered sugar, softened butter and vanilla together, adding small amounts of milk until the icing is spreadable. Ice the rolls while they are still somewhat warm."
+  ],
+  "source": "https://cdn.shopify.com/s/files/1/0450/5501/7111/files/Amish_Cinnamon_Rolls.pdf?v=1795487731",
+  "sourceNote": "Elizabeth Yoder’s Amish Cinnamon Rolls, published by Mad Scientist BBQ: https://cdn.shopify.com/s/files/1/0450/5501/7111/files/Amish_Cinnamon_Rolls.pdf?v=1795487731. Ingredient quantities and baking temperature retained from the PDF; directions paraphrased.",
+  "reviewFlags": [
+    "Untested draft. The source does not specify yield, pan size, or measured filling quantities; determine these on the first bake."
+  ],
+  "ingredientNotes": [
+    "Gram amounts are approximate conversions from the original volume measurements. Add flour gradually rather than automatically using the entire amount.",
+    "The icing is the original powdered-sugar butter icing, not cream cheese frosting."
+  ]
+}
