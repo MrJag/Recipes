@@ -7,25 +7,50 @@
   "status": "draft",
   "photo": "./public/images/buttery-leek-chicken-potpie.jpg",
   "photoCredit": "AI-generated illustration (not the NYT photograph)",
-  "headnote": "Saved for later import from NYT Cooking. Source rating: 5 stars; total time: 1 hour 40 minutes (as shared). The description indicates a creamy chicken and leek filling with celery, thyme and puff pastry. Exact ingredient amounts, yield and directions are pending verification; this is not yet a cookable recipe.",
+  "headnote": "Creamy chicken and leek filling with carrots, peas, celery and thyme, topped with overlapping puff pastry. NYT Cooking rating: 5/5 (33 ratings in the supplied screenshot); total time: 1 hour 40 minutes (as shared). Directions were transcribed in paraphrase from Anthony’s screenshots. Ingredient quantities, yield and oven temperature still need verification.",
   "ingredientGroups": [
     {
-      "title": "Known components (quantities not yet verified)",
+      "title": "Filling (quantities pending unless shown)",
       "items": [
-        "Leeks",
-        "Cooked rotisserie chicken",
+        "Butter",
+        "Leek",
         "Celery",
+        "Garlic",
         "Thyme",
-        "Puff pastry"
+        "Chicken bouillon paste",
+        "Mustard",
+        "Black pepper",
+        "Flour",
+        "1½ cups water (355 ml)",
+        "Heavy cream",
+        "Carrots",
+        "Frozen peas",
+        "Cooked chicken, ideally rotisserie",
+        "Salt"
+      ]
+    },
+    {
+      "title": "Pastry topping (quantities pending)",
+      "items": [
+        "Puff pastry",
+        "Flour, for dusting",
+        "Beaten egg",
+        "Flaky salt"
       ]
     }
   ],
   "steps": [
-    "Refer to the original NYT Cooking recipe for the complete ingredient list, quantities and instructions until the import can be finished."
+    "Oven temperature: pending source screenshot. In an ovenproof skillet, 2-quart baking dish or 3-quart braiser, melt butter over medium-low heat. Cook the leek, celery and garlic for about 5 minutes until soft, stirring occasionally. Add thyme, bouillon paste, mustard and plenty of pepper. Stir in flour and cook about 2 minutes, until lightly toasted and fragrant.",
+    "Gradually mix in 1½ cups (355 ml) water. Raise heat until simmering, then lower it and let the sauce thicken for 2–3 minutes, stirring now and then, until it coats a spoon. Fold in cream, carrots, peas and chicken. Season to taste and set aside to cool a little.",
+    "Unfold the puff pastry over a floured surface and roll to roughly ¼ inch thick. Cut into triangles or rectangles 2–3 inches long. Arrange over the filling like overlapping shingles, leaving generous overlap to allow for shrinkage. Brush with beaten egg and add a little flaky salt.",
+    "Bake 30–35 minutes until puffed, cooked through and evenly golden. If certain pieces need more baking, shield the browned areas with foil and bake about 5 minutes longer. Let the pie settle for 10 minutes before serving."
   ],
   "source": "https://cooking.nytimes.com/recipes/797877730-buttery-leek-chicken-pot-pie",
-  "sourceNote": "NYT Cooking, Buttery Leek Chicken Potpie: https://cooking.nytimes.com/recipes/797877730-buttery-leek-chicken-pot-pie. Full recipe currently inaccessible; complete import pending. Image is an original AI-generated illustration, not the source photography.",
+  "sourceNote": "NYT Cooking, Buttery Leek Chicken Potpie: https://cooking.nytimes.com/recipes/797877730-buttery-leek-chicken-pot-pie. Adapted from A Cozy Kitchen Cookbook by Adrianna Adarme (Ten Speed Press, 2026). Method paraphrased from Anthony’s screenshots. Photo: original AI-generated illustration.",
   "reviewFlags": [
-    "Incomplete source import: exact ingredients, amounts, yield, temperature, timing and method require the original recipe. Do not treat the listed components as an exhaustive ingredient list."
+    "Draft, not tested. Full ingredient quantities, recipe yield and oven temperature not yet visible in the supplied screenshots. Confirm before cooking."
+  ],
+  "ingredientNotes": [
+    "Source tip: Substitute 1½ cups (355 ml) chicken broth for the bouillon paste and water. Add the broth during step 2."
   ]
 }
